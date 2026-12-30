@@ -3,7 +3,10 @@
 تطبيق أندرويد خفيف جداً (**Kotlin Native — 574 KB فقط**) بواجهة عربية `RTL` مريحة للعين للتحكم في راوتر **Huawei DG8045** التابع لشركة **WE**.
 
 ## تحميل التطبيق مباشرة (APK)
-افتح صفحة [Releases](https://github.com/kerolosmmo7eb-stack/routery-dg8045/releases/latest) وحمّل ملف **`routery-dg8045-lite-v1.0.0.apk`** وثبّته مباشرة على أندرويد 7.0 فما فوق.
+اضغط هنا للتحميل المباشر على موبايلك:
+**[⬇️ تحميل routery-dg8045-lite-v1.0.0.apk (574 KB)](https://raw.githubusercontent.com/kerolosmmo7eb-stack/routery-dg8045/main/routery-dg8045-lite-v1.0.0.apk)**
+
+- SHA-256: `83e081c99d9679892cf4370ce625d14a9845ec6f156251dbe012e9cdaf39caf2`
 
 ## أهم المميزات
 - **إعداد مرة واحدة وحفظ مشفّر**: باستخدام **Android Keystore (AES-256-GCM)** داخل الهاتف فقط.
